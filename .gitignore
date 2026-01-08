@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+!.gitignore
+!README.md
+
+# Include only script files
+!*.R
+!*.sh
